@@ -2,7 +2,6 @@ import random
 
 from pydantic import BaseModel, Field
 
-
 class SeedCardResult(BaseModel):
     """
     Результат генерации карты.
@@ -11,7 +10,6 @@ class SeedCardResult(BaseModel):
         card_id (str): Уникальный идентификатор карты.
     """
     card_id: str
-
 
 class SeedOperationResult(BaseModel):
     """
@@ -22,22 +20,26 @@ class SeedOperationResult(BaseModel):
     """
     operation_id: str
 
-
 class SeedAccountResult(BaseModel):
     """
     Результат генерации счёта с вложенными сущностями.
 
     Attributes:
         account_id (str): Уникальный идентификатор счёта.
+        virtual_cards (list[SeedCardResult]): Список виртуальных карт, привязанных к счёту.
         physical_cards (list[SeedCardResult]): Список физических карт, привязанных к счёту.
         top_up_operations (list[SeedOperationResult]): Список операций пополнения.
+        transfer_operations (list[SeedOperationResult]): Список операций перевода.
         purchase_operations (list[SeedOperationResult]): Список операций покупки.
+        cash_withdrawal_operations (list[SeedOperationResult]): Список операций снятия наличных.
     """
     account_id: str
+    virtual_cards: list[SeedCardResult] = Field(default_factory=list)
     physical_cards: list[SeedCardResult] = Field(default_factory=list)
     top_up_operations: list[SeedOperationResult] = Field(default_factory=list)
+    transfer_operations: list[SeedOperationResult] = Field(default_factory=list)
     purchase_operations: list[SeedOperationResult] = Field(default_factory=list)
-
+    cash_withdrawal_operations: list[SeedOperationResult] = Field(default_factory=list)
 
 class SeedUserResult(BaseModel):
     """
@@ -55,7 +57,6 @@ class SeedUserResult(BaseModel):
     savings_accounts: list[SeedAccountResult] = Field(default_factory=list)
     debit_card_accounts: list[SeedAccountResult] = Field(default_factory=list)
     credit_card_accounts: list[SeedAccountResult] = Field(default_factory=list)
-
 
 class SeedsResult(BaseModel):
     """
