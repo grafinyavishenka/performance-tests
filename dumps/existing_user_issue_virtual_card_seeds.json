@@ -1,0 +1,5104 @@
+{
+  "users": [
+    {
+      "user_id": "aab16c14-fe6f-486d-be77-e76be32546fa",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f14a2f93-6fe7-4cd5-be1c-44e6a260cc97",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a841f72e-6685-45a5-83f6-3b07953f857c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d68fa0b2-7323-4550-a326-f44625c11e49",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e6506821-b056-4de1-bddc-a591074aea07",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f1a60766-ffbe-47ab-bcc9-70a841018505",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ee1388a2-e29a-4579-90d8-2b18e9b7ce6c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c037d110-8e54-45bf-8246-91f927829799",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c512d603-2300-4bf6-9bd8-31c753929b08",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "698b0ff4-a031-4d71-9c84-f0ed4fa39202",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b431067f-f7d5-4c4b-b221-ffa62f76b11e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f593ac93-8535-45e5-98bb-33dafdc8e4da",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9809c909-9e19-4ce8-b1dd-0fec41411150",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "2effd78d-beab-4ff3-a20d-a92a0f704dec",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0bd18586-6602-4cf4-bdaf-559dd6633711",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6ecb9e45-4274-4408-afc3-08afb5b994a0",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d8238632-d0a6-40a2-b416-7d437d51e0bc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "1b104c14-6d09-4585-84b6-73fb7f6150c6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f6ac4eb0-cc9c-4947-999a-2587e3676b29",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "42416d6d-aef3-488c-a082-4cd1dbc93592",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e2fe12f1-3ef2-48e3-a14d-e32629230c60",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "72ace0a2-dea6-4668-b318-0f5fd96f1e9f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c3b0be35-48d6-43db-8533-a6a88fc90dfc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "32a46a96-2f37-48f6-b06e-052bdf17746e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4d0bf172-5c21-44a8-9329-6516fb002a9c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "32ac84bf-92b2-4771-9a97-d3b25a2cc556",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ca79c89e-288f-49ae-b825-7d3a4e98d082",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3b1909db-bd1b-4c6f-8a04-178d3fe52d57",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b3f32747-5800-4ec1-8f08-dcd9052f7238",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "18039847-42fe-4e95-a9e1-af55b97df481",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "12c6e352-18eb-4fdd-8cbc-10edb58f021d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4d678730-746b-448f-b1e5-37cb869c0b5c",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0a41069f-7798-4446-8a61-3da5c71235cf",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4819a979-155b-4e29-af08-8ac62c0ae30b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a593f176-359d-4570-876d-a664c0e91652",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "40ccb411-c602-4fa4-95ad-828fdd9f6249",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "53d72d17-9aff-4a69-8333-8831853a2f7a",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "82d8c94c-c171-4c9e-a9d0-6b9c6eb5d671",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ac2f74c2-20d4-4148-985f-acd6551950ac",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "24f335d1-99e2-41de-adc2-344781bf54b0",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "02f3fc88-499f-45e3-92e1-9a433ce38146",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "199a4519-aab2-4c15-bed4-e86b34a30660",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "25938fb1-95f4-43f5-b0f5-058b23b509db",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b8cfe932-dafb-4639-b4c6-257f4aabb080",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4f1fc07d-0924-4d9a-a43d-4049ffb954e9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e7fe6cad-b0a4-4de2-8ed0-36bd1a18e583",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "147823a2-db01-4f6a-b624-c087b7dfbcbe",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4681785d-bc67-4302-b126-92f673799433",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d705f656-1ddf-4c50-b5c2-e34fc601b008",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "98395491-0d3f-4178-9d0a-6c7d4e11d8cf",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "97ac516b-0131-408a-9ba8-2c3a51e246c9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "0b5e96c7-02b3-4484-ac5b-3afcfd079475",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "abd47f37-8938-4bda-bdd6-128abc8b03da",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "aa1b1580-b136-4c7c-9f34-834e5694a127",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0c79f5e5-c3c7-4e74-a48c-6add100311a0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "557f2c63-d7c1-42c3-bd69-260f31645f95",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "df0d10af-407c-49db-a648-ef71126dc213",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "88bc0c38-38d8-4a81-9524-2f499ced4c33",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "79b562c2-ea95-4539-ae70-b74277836242",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5d0fa4ab-f3b0-42a9-9419-f644ed497148",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0d8faf5a-cfe8-4c12-b7dd-4b434543b312",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "165bb805-c236-479f-8288-4c4a000407c3",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "74528d6c-9073-482d-beb5-99feb041c900",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "04ed21da-39b4-411f-b103-9ee8be6e59fa",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3cfa1017-74db-4165-a2ee-80d7166367c0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "02bd1b6c-77ea-4b4e-91dc-32c8c96e5b80",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ac4810c5-57e8-4726-b020-5725826ef318",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d16a74b2-e540-4d72-b295-686c24bd412b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "660d7913-5006-4a24-a510-69d279116943",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "da402df2-84bb-4dbf-aaaf-593a75cfddc1",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "fc2a1839-0edf-4d96-a441-c2730b10f565",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "db5efe75-e701-4662-b366-08eda11b19b5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4635e00d-9c7e-4ae6-a0a9-017df440dd6e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "99fb0790-62eb-4dd8-bd86-614ffc35f36b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "725beaf2-6356-4c37-aab6-9a5d9512adee",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "31eff9e9-e5c5-47a4-ad45-f0c9cf417235",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f010ac16-2136-412a-801e-2600bfd0b6a7",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3938fb5b-76eb-4e06-8e09-7fdfcba5e4fa",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8c2dd550-bac9-4f0d-a991-83b47f37a181",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "abe6008b-bd0e-4e35-9874-3cf4625a9a97",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a534a8e6-5882-4222-a879-11d2223d5e66",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ae6dfa74-4ba1-4029-8309-f8d2317476c6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a4cf7b5c-bbce-40ce-b994-99101f1bc23e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "31230c57-01fd-4d1c-9a7c-89049e4f05ce",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "cb027a3d-ac97-4b89-a9b8-1f5b4a5a8a24",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "59fd8a42-541c-4a7b-a6e3-5abd599de93f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "aabe3ba5-2fe6-4121-ba1d-6f77041d3ab8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a3d80f76-dc4b-4e1f-83f7-9f29ec73b41f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ed0f37a8-1fa1-4333-b042-bdcc74f92b89",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "82ea2e85-4d66-45a3-8746-ac815ab66d34",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "fe853ea9-b80d-4c32-b6dc-89479870fdf6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "42d0ca47-fe8b-43a3-9972-077520c5eeee",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b3578c00-f9ef-40c1-bbab-4b7788fb319a",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ba241715-2e72-4a40-be32-77f17cbd9654",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "088aef83-d54d-4658-8ab5-020a2977343e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5edd4f97-6538-4b5c-bddd-1cff932c4ec6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "274ca424-a60e-4d3b-9513-a99b9e601a39",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f5962e47-225c-4e66-a501-27c30c5e197a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "098d8072-4645-4213-8e4b-a25fc85da089",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "64b487a2-773f-4630-80a1-eb3fc4769091",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1aa4a1e0-06ab-43eb-8999-022323c87ffc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f1b94f11-8002-4b58-8e23-200a7af00ddc",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "73949526-89a1-4a5b-b418-f22095181bc4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "eaa552af-d214-439d-b93b-3103e58fb5a1",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d4a88e4b-052b-437c-8d30-bd5a8d594509",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "512cf860-485d-4d9a-b9eb-50a770c8898d",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b3c1ce12-75bc-48ef-ad30-3fac404db7d8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e9e44803-d65d-4891-9ca2-54eb63efec85",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "758c2c07-9967-4ec0-8b54-3e9398288c37",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7a631eba-39a8-4aa0-8bef-fc5ab7d99ee5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "2c083e7f-f191-418e-a9a0-57f5b6e66796",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9934c0aa-9213-416d-a73b-f11f0f29dde2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b2daa8db-8b5d-4e99-91d0-8c6c768b7e86",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "516b13c7-eab7-46d1-972c-1887f0162c90",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e4fe24b8-e137-441e-a23d-6ff67d8047e0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9da873a3-ced7-4920-9f74-63871ca7543a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "34e421d3-ada3-45f3-a3c2-89ff0cf72700",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4d8b0f0b-61af-447b-ab37-a1f43b879f96",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8aa2317c-4df1-4f94-be5c-b92b7676252c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "941316ac-3e54-426a-9769-3d7b3d8638f9",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1aa49472-f279-4c9c-9867-1fd3ccf8b6f2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3fd722db-d750-4cd9-bfc8-5e09d11d8cf2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "30fed718-2ee9-447c-84ee-aacd92f5f628",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "60586090-6492-4df8-9b7a-83a85d3ba418",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "51e0cd95-8b5a-43e0-89f2-155d06e6b67c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "21799bf0-2a97-42ba-872e-703364e8a391",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c2dc20db-8524-4c01-b756-32d15ea459e5",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "aa1d4c0e-4daf-4bcb-a28b-864576a12fe5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9d2d8bda-c3aa-4664-8983-5bc11aa6c015",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e7c0fe5c-6294-48fd-943c-0adaa41894f2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3662606c-a90e-4cb1-a2bd-830d29d47eb4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "dd865bdb-b864-496a-bf92-ed39b3ea520f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "dd4e7dda-f7d3-448a-8024-1e33f20418bb",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b6cde614-3832-4469-b2e5-d154bf3ff094",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9f7c216b-4523-4adc-bb5e-7addab62b09b",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6173a12c-6024-4d3f-b0fe-24d926d79e6b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d087eed5-473b-49d5-b96f-b1c309430747",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3e2e5f3e-4cf3-4900-a0f9-3afc8d5a6659",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d61d0f0f-37a8-4ca5-b52b-603cfd4506cd",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "644359be-3ab1-4905-bd62-16171e54a77b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a78d9138-be64-4e9a-b276-e3d48f83803c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9be8b7dc-5985-46d5-843b-a3e4d7a93150",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "82231137-7174-4b42-838e-14fb9530d262",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "20d9b17e-8e74-4c96-b772-e6885aa64877",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a368bbc7-9c08-48a7-8384-f394d5191996",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4af99db3-9bb5-44f4-8e00-c508b11d4807",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b1d375bf-73f4-4e9e-bf23-c4866d841e37",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e24e8ba0-3f20-4d77-8dcb-99c7cf7d4ad6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9ca879d0-80e8-4293-a88a-41c590e2f9ba",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a5e92bca-b879-4fdb-b160-3f3a811a04c9",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d28ec1dc-a145-4578-8eb7-a3cd373fc29d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7f744157-6173-4cf5-9936-2aaadd46a57b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e30fb567-1b91-4c53-98db-a468e1b79470",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "76939b92-4476-4a0a-9943-bc92ea35a757",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ab7c4ade-6e25-4a43-bf7c-12e469cad1f9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3cfdda12-d779-4e52-8043-a513edefa571",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "bd44a7cf-087b-4d15-bd49-2da1d05ea3db",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "68c08c2b-884b-49cc-8b18-e9126dedd8b9",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "812c8a4b-86f4-4dd1-b157-f56f930c4fc6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b2f3823a-23da-4597-a222-6a2e2eb42b10",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f9194b50-ea3f-4cf5-b7b0-382790402320",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b7456dc1-ab1f-49f0-b829-88dd54147f4c",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4002e8e2-1fbe-42cd-b6db-70e58e4090d6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "414fca5d-8c58-40f1-8281-14c88a875031",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "2815205b-4cdc-45e7-93b5-2d7a20aeaf8f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ba611fd7-adc6-49a5-bf24-1bf7c1bdb790",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "00970167-187d-4b38-ac16-fb561ec3a5fc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6c6d1a2c-c64a-4ee2-8cc9-a95e0e0e2679",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "18fd94de-cfae-4084-bc36-5384585ed3ed",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7384b803-b3fa-45d4-ad99-77d96e89e019",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "2115e051-308b-48a6-a0af-b13b7daab1e2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8b420e2b-aaf5-443d-897d-8f6ff18f7d12",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e2f24a88-2647-4074-8eb0-8c27be26d9b9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8714757f-5f06-48ea-9ee3-60d7f16ac967",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "630b16fa-4128-44c1-8a26-6eebcbede7ab",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c86d913d-96dc-4689-ac50-3d220b0fd8c4",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "78d1a421-f3f1-44f7-b3c5-bf2448ad91e2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "87f97132-101a-4761-a9f6-0c80666f90a8",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6f06153c-8749-41db-9da3-deae827ab848",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b4c1cbfd-abab-47df-b552-9f60aa2a7615",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "37c8f8f3-0eef-4ea5-8dc8-14dd08484c6e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "82848c95-1c58-4c83-a06e-5146c2ef1189",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "29209734-989f-4df5-8d6c-e80ee7c50dce",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "181fd602-88fd-43e0-b4ab-58c446bd92ce",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "33f51f46-1790-4c2e-8bbe-00968976d911",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6ddaa805-78a3-46fd-b5d2-6a5c05e4b40f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "658518c0-1af9-42fc-a419-4c52595d1b1d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d847624d-59e1-4da8-9dd6-9f85d0ad6f71",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "bf0c15dc-d0c1-4ef7-982c-38e96d944d12",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c5b13a36-b17f-4033-a93a-3acec0d71d3a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ffad7619-e778-46f7-82bb-ee8495a7ec73",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "31a03a54-bf3f-4e11-bfe4-021f8e146503",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "59bfb545-595e-43fb-b264-f5cbd1fd4333",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "de5b5e70-fa90-4af2-ba4f-daf7f098657a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4733c7f9-284d-4881-b5b7-60279c5499a2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9cc75699-c627-4cf2-b319-be518f633c82",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9b038e14-0937-4016-b3e0-3dc407b8d14f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f43636f8-5077-40f9-b938-5ca700fc0251",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ed2c1a31-21b3-4fae-aeee-7fc602e757cc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a5689149-0cf6-4bf4-a284-27ef202782b3",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "36699d39-0a7b-43b5-948f-f4e9777d6609",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ee3eaec0-486f-464f-a416-402ba6000154",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "423f21a0-fe45-44c6-8bc6-f3cddc71f29e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "411ef208-3701-499c-9e67-3700580454da",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "2f136b6a-c11f-45c1-b47f-ffb42ad35e80",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e46dd069-6b0f-4540-8ef9-cb4554dc6d37",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "dac6919f-6097-431b-910d-db681ffbacc8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6be690cd-e4e4-40c7-bde0-35b27d80b10f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ab60c7e7-6b71-4a23-a2db-58b1ae2dc905",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "129f6b80-fefc-430b-8710-f6e0ad14bb3a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "893f3d9b-27ab-4f76-b37d-97a5ad9dbdc5",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8164552b-b3d1-4535-bdf3-2b5501eacd55",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "7878a064-1194-4696-8d55-ed7135310e4e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d2a6d2e1-da9a-49a9-b9f7-f75bb30cbaa1",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a26f2a37-5f74-47c2-8917-4b7164c3a04b",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "2bbf3316-d69f-4c1a-8359-20e57f58b83f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1c79413d-518a-40f0-a94e-fabb4840794a",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8c75974a-1bce-4ff4-abcc-7a0ef1a8f259",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "958c7d84-5b04-4c83-b39b-1ab1ed6e47b4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "49f04fea-c0c5-46ab-b24e-0db19f1b6ca3",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e10c36cc-4e75-4a4a-94f0-3ce9bfb1e363",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "52375de6-f905-491d-acfd-7da53f81ceac",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9f81063b-bf98-4930-ab14-3225480af4fa",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "550c4d55-add3-49e4-9940-f0f251dd4cf0",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4c8d5962-532c-4eca-87ab-737635f692b0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9ddb439e-2614-4a47-b48f-c11ec3226b27",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e96c7c38-fb07-4981-850c-25ef2ef99537",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7689638b-36e4-4aaa-b05a-221d378680bb",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a0164af0-22e1-4f85-9acf-9c71e788cfdc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8ef08430-f241-4616-9205-e18d6b98c839",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "38ea7aa8-5a4d-4bef-9d77-7c81909383e3",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d098c14d-8e97-4b89-84bd-22bcbd211297",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d726286e-034d-4027-b0d9-e5c9a7631412",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "1e119b89-0e04-440d-ae73-85793ddd73d6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9395b798-316b-4eab-a14f-c1a221f9907d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c477cac5-51e4-44a1-a86c-37d39a210903",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b1961325-8603-4170-880c-5643e9563699",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9379a271-1198-486b-af1a-a22ac01d9793",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3355934d-3d75-4e1c-af5e-706e85e77ce2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4e1de48c-674d-4ebd-9ed2-00db10543db7",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f28cb69c-fd71-492f-97f4-f47f53be016f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "efe5ef30-785f-4d18-9cd6-ce170e03eae2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9c325fc1-72de-4717-8c8e-41dc9c7e5369",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "40cb3e25-54a1-4362-a993-193594ed75e1",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b6276032-d7ba-46d1-984e-5b5ef878066c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d69acf1c-b8e8-4406-bf9a-27056f8f45f5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9ce23fa7-d1be-40b3-bfe6-73ae3ad53ddb",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "1c0c4bc2-87a7-4f37-b3ec-d2d1a3429989",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0db22950-dd5a-4ebf-83d0-f9c371722bab",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9f1bc3a8-f370-4a06-9f21-5f8ab4b8a2ac",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c29b2b6d-5bce-41fb-a6fd-792131e5d2a3",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "70f43693-efda-447b-a488-4674e5d6eb81",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8b2f6a67-106f-4fbe-86d8-77a8672d117d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "63173a28-2833-44f0-bf6b-18f06ef4fa7f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "bc1b6170-578b-4740-a315-66600a4237d7",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "bf5f2e6f-d444-4e6c-811e-0c38bb87eacf",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9d8837a7-fcba-4430-a85d-1f236090d73f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e3baeb16-1689-45b7-98ef-84e189b55026",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a6f5bf5b-9789-4b9d-9b8b-1c5f5fc3717a",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "74965cd7-9674-40fd-85f5-1a10cb3f7c96",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9edbe29c-a192-441b-98a2-9854093f77b9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ad6101b6-28b9-499d-bbe6-747300a43fde",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3e08f67e-9935-4e1c-82ef-fed36600b4d8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "92320fc0-0764-46fa-bb8f-63b267236084",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a21f0403-c935-41de-bccc-6eac702a61fe",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5ab8e8ef-2505-4bf5-996c-148be701d883",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "01657b2e-57d7-49c1-ac7f-d2e88a611cfc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "cda2de38-de0e-4707-bb1a-1b71be65c187",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d47d308c-438e-40e8-9a69-baf8034d544d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7ee28694-680b-4234-9a1f-9206ddb550c2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b5532fe4-6be1-498d-8593-663b87692d9e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9a2d7013-c0c8-4d0d-9644-55783c2631dd",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "eb3af64f-c6c9-4285-aad1-e28582145b39",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "fe766499-a80e-417c-bc38-5f7746ac3857",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "dc028147-8b75-4fb0-8ec6-5e6ac7439455",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b1eb0889-78aa-4b45-935d-322445ebac55",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "84e5c337-10f5-420f-aca7-56afa1a01750",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "624b43e6-fe08-4ee0-8b46-afc4b809bf35",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a994059d-62c1-4944-a8ef-e7966310166c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9ecda3ef-81c2-4651-86e7-67b885c754ef",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c47dd42e-808e-4885-9744-3439b6b1fb05",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9e892949-7e24-4dfe-9126-0cbc67ed55d6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "813251a0-db0e-4092-b876-a48cfd924608",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "0034f45d-e377-451a-92c8-dacde167f6bc",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "bdcad140-222c-4fca-92c0-022989e75f08",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f3873df8-8298-4201-af75-63d372f90bc6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "fdee7dbe-d213-4246-ab98-efd9f6049ec2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9e86845b-d472-4aec-a870-e316c772be65",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4373388a-0030-4b2a-8623-10c1182ca343",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "285a3712-d05d-4ca3-ab9b-507c92d654c2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f4b8793b-ba1e-4983-a414-c367a5fe71dc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "02391d22-47e0-4512-bb2e-493e6487d1eb",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b956f96f-5149-4b94-b0e5-c8ebcf255a3b",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d221931d-4d79-47bf-a07c-d9669320b76d",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d6690ff9-69f1-48fe-874a-9c7b872e918f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f31eb24b-96f5-456e-87ff-62b8a0aa2b0b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0096130e-978d-4179-98fb-810394e43bc6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "021c7985-71f4-4621-8ac4-d3aff62787e5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "33f4de15-0d52-429c-aeec-fcb7fb66328c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a3400a0c-8842-428c-b063-016e79bc6a76",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "cf025918-3c9c-42cd-b5d0-4ad14b26a615",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "914e9597-0736-4869-b2b0-4236f22bce17",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c5f22109-433a-4c3b-b292-c790157a4c2e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "75d84f1d-230f-4dc4-9c2a-9c4809f27d01",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4e0df0df-c6dc-4a47-8356-cbc95cf762c8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "53ded403-b6a3-4b75-9d25-54c5e637f33e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "eb744bd8-2acc-4717-a091-a030e03d978d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e8feba6f-1b04-44f3-8ced-f017c431c5ca",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6bc9aaad-8065-4454-b2b4-418873b50c3a",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a8c5919c-6eb0-4057-be32-d441d22f2a6c",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "7f47e4f0-dec8-4cd5-8023-ebe169e4a385",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6149cc25-98ac-4d31-919f-5eef60f00fcd",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9f7646d5-3e16-4ad4-a635-f06c760ef520",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7ee64e4b-b30b-4592-8918-4137c552b7ac",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d93c9b76-0806-40d2-9b86-e6e7e7f3317c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "818575f8-212d-4b03-ac15-5788273dc70b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a4967406-39b9-4376-af2d-572ebf2ddf76",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4705c440-772d-40fc-bbb3-dca721a6b3d9",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "31f46384-b636-43de-9dac-6d64fe9394b9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "adeea598-812d-4b99-a450-016a45a6a181",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "35c769ef-973d-479f-98a6-1c4bb1e8c35b",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e54c0a99-1c5e-4a4c-9100-1720b597dabb",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1b2e7964-bdbe-4a09-9850-9e076ddcd7f6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "14c760b9-201e-44d4-8c59-fb702fa21dd4",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9a0771df-f847-49d6-a5ec-1e4980ecc2ac",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5e24fef1-10a7-4ba5-a3a0-7d83b661d91f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "cbc4a223-925b-42c2-a742-5c296be134a0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9efd90d6-43c0-449e-9083-17cf6354be36",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "263b7722-399d-400a-955c-14497048e58a",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d56df5ab-36e0-4b5b-a695-19f9623a0c72",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "53ad1352-e840-410b-9266-98ccd7c692fb",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d268e441-e577-4aee-844f-e313e997cee5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3a92ceec-742f-46da-ba2b-20a47b1b7fa5",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9adaa77e-4b89-446a-9dfc-bfbd9afe892d",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c32bae7d-0df0-4d12-954a-dfdf8b6ab933",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8cdb8e28-5f00-4d6d-8344-3f4913c4b889",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ce5607a8-f81f-4986-b4d8-9177900837e2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "616e1521-be85-4513-8eaf-1c7105d47188",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a9dadce7-5665-4645-be6f-a349570a9387",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f257c2d0-4ef7-41f4-97b6-b26043f9bea8",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "7b23a37c-f173-4024-8fcd-6049106482a1",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "276efdae-b199-4450-b185-7f2361a240ca",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3cc741f6-6a4b-43fd-8a26-264c3fb8a22f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6a000dbe-6469-4cf1-82ea-c2f101256b2a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "40b4c109-b63a-4a31-969e-f37c9959008f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "eed5a541-92da-4ee4-87b7-159a3df62f5c",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e3ee72bd-9895-4423-be4b-eef31953a810",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a891c85d-b9ff-42f0-9a9a-00973c58438a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "bc8fcb37-6244-4d88-8fcb-48a95a5a7ce2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b131dcfc-2ba4-4f16-9c32-354ded917e7e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1ac874a3-5528-4fdb-ab6d-200180c3d831",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7d2c7dc0-fba7-4a85-8dfb-7c2cee5334ce",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a4af7b8d-e1bf-4a5f-babf-779c39aa832d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "fce10e41-ca06-4b58-a29f-ff049d3275fd",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0d0e38b9-6067-4957-9a6f-de987a3611ab",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7248a998-7c79-41cf-a62f-13d9b0f09639",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b4285380-333c-4c57-87aa-356f8ba7c707",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "eb7fcf82-0e8c-480d-bc67-5f41fc1193f5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4b17edd1-2dfd-480d-a162-4f09c12149dc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "cef31019-fe00-44b7-9753-b91d2f4d0481",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6f2b8204-56ba-4e8d-9620-30d663286b13",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "356d92b0-612e-433e-ac4c-37d619921430",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "eab4ff47-4c5a-45df-8219-87bf34eb69b4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6bd9e028-16f9-484d-b1fd-6a688c09ca2a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9a8cc39d-3c3a-4235-b852-27e5ba622436",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a80f91ee-d068-4bd1-92c4-a9086e98ceeb",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "76b86d18-d7b0-43df-9dac-65ec614bd815",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9f9fe910-7d1d-41a3-acc9-cccf4cde6b84",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "eb990e78-5689-4013-8759-a8d98a1982dc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9faba752-6989-4ab1-8ef8-006cce146983",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "35849d26-da33-4ab1-b260-9b320480eea7",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9a8144b0-ad5c-44bd-a2f4-4072022ab92e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ea7cc369-8dc0-4557-891c-b7d5a1a7f910",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "78e3a7e1-2fcc-4fd7-929b-4e73f17ca530",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "392767f3-5400-42d5-9c48-2ea11a6b0509",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b6367428-183a-4ae9-b660-5f8352b296e1",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0976a53a-fc15-4f0b-87aa-32dc4c69db91",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "965db122-6863-45ee-956c-79d1b1455f4a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8e1d136f-6211-4dd5-8a1a-8f304dbed853",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9a6e9a1e-e85d-4570-b758-2470987b1034",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6d3bd645-da4d-4227-a03e-8a8fe11dc27e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9fe21310-30cd-48c8-9c93-59796487210c",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6036d99d-04a3-46f5-a35e-f82db3643369",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d931d581-19f7-4931-a4eb-4f08fd8f0092",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "5fa35884-bced-46b0-b302-4149ad614fb1",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b6cfd52c-8d02-49b5-bcbd-cbccc4708c7f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b2ab5a85-fda5-4f66-9009-68695ab234ab",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "32f32d98-4269-4275-8f7d-6a53abb0d3a6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4949b058-d617-4edd-a605-f2d1ce2de09b",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e41cb633-2a13-4ffb-b7d3-4303e47a9c56",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "16d8823a-29a7-4653-adb4-df4a3013a1ca",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "45fbf82c-6c7e-46d5-bc12-e05ff47d5d6a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c0f44427-0ef0-4330-9dc2-6711528bfdb9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "205ed593-782f-4d54-a244-91fae63d0326",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a5aa65b8-9e27-4dd4-ad67-9b92598b9017",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "fb6bd2f0-7969-46d2-8258-04918457522e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1cc909c4-10ff-45fa-8bdb-cf6a0e99597d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3d5b78e2-63c2-4e91-aa9e-83148e0fffbd",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "978f6e93-eb6f-4d4e-81a8-9bf2ce9d0f2e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "160f5b8a-87dd-48e8-93e6-81de960ed2cd",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e2c9ce31-59e7-4b98-90dc-cfb2ed2490ef",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6a5d381c-ac6e-456d-959b-3aeb52470f68",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a8aacb32-adaf-4167-8d98-b317b5e36f57",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "80257a49-3d39-45f5-bdb7-dd3b2b308112",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "5cf8d37c-0db9-4049-8f1c-98b2e1df2df3",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "996db3f8-69eb-4fc5-b12b-98c6437fa134",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d2980449-a5f6-4c64-9ac6-5e4a48acfae1",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ccc7b48b-c690-4497-9412-7d833019b548",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "82dd285d-142b-4fe5-8dee-02b97a1acd16",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "17060a33-b7ab-4cb1-a41a-a6d7b0ab1939",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4f9c1d99-7c43-4ac5-a579-d907ea9e3b96",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ebf4bf73-477d-492a-be93-ec9f46c5f965",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e39ac705-2879-442a-88ec-bc391d997b0e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "89b6f29e-276d-40ab-907c-b94657d08381",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "085fb453-f17b-4577-a3fe-872c59354007",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4aa08cbc-d39e-44c5-9cd6-5d3581e125f6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8d93a10d-949c-4b7c-9856-9fec2292fef0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c5da688e-4957-409a-bcbf-95c8418579b6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a25f904e-e26a-407b-88aa-da1ec5e5842d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f5ba3f19-9f3c-4bc3-bdce-a59e25b10396",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "60bc984f-5121-4f60-8e9f-f449e7db3ef8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "aa9e3c18-5ecc-4b52-a48a-a880f5428172",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d7ecba1c-fc9c-40e8-aca0-fa4c7eaab6fd",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "b0ba035d-2d09-4817-9eb8-3dc035d27af2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "cad9d682-0d28-4c1d-8cda-1a5feeadb36e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8dba780d-173f-40e5-a09f-19b0ce7f1245",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4fd97c24-8011-45c8-8088-dfb225980887",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "dc638851-51a1-4470-a73a-633bc3d8f8f2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1a7da841-e684-40f5-8167-e7680317eb13",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d5bba8af-397a-4da8-b834-6f4bfdca85b7",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1feb0581-e80b-4640-b7c8-53c65f57fd13",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "1583905b-8e41-4e31-9023-56a2f39e55a8",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d92aba62-4fb7-48fa-bc27-df9b3f6fcc29",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "1b867675-e241-4d8b-bc1b-f6917364d7a4",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "10595631-de71-4d55-9ba0-e429c51389a1",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ea0ca95a-096d-47a5-b727-54c2400a9e99",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "89c7ba43-f747-4805-a901-8e0cc3d39a74",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "51912de3-5dff-4222-9c93-9b533a46670b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d5908162-1a64-42cd-8c92-fd1d420351ee",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "be377a88-a1f1-4383-8cd2-9bba3cea0163",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "76d94491-b711-45b2-8eca-0e5ed2bb4839",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6cf281f3-6b6d-4e0c-89fa-11300ed1cc83",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1c822c3c-ab9c-4e7c-a25c-3853f210a08d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "425d4459-c0aa-4666-8f5d-6015b9c0f533",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d139f8be-d917-4962-97c4-4f724072d067",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "74e6d326-afa8-4b2a-aa51-800de963272b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6ac56b12-af32-4df5-8f95-53d771ab9a5f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8151c430-4cd4-4783-8269-91123a253ea5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f71d49b2-9f0d-4535-8b3a-c4a690319dc8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "0cfffed1-49b3-4923-8740-a6091f4e1f2e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "9526ea49-4950-44ed-b9b7-95089c4c79ba",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "facb5f4d-5e59-4897-af22-4525fdaef555",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a8dc59f5-37cd-4768-afdd-3902a62d94dd",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6c1558cd-edc6-4b36-b76f-c193c4f51114",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "284ac624-6a47-4649-847b-906bc0cd0a29",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5b78c195-69de-4932-bd45-ea0b4a0a826e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1577c333-095a-4e92-be1c-0f21fd2f1524",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ff85401d-6449-45b1-8ea6-37bfb7d58f5e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "fa87af96-2e9b-4933-99a2-eae7c42c3430",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ccb2d562-644f-42dc-b475-da787ee9ea0f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ca439ebe-1a93-468b-99da-7488f5b25107",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "430924ca-f3d0-4fc8-bf85-7fe1ba10884d",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6833da3e-da25-4318-85bf-6b6085a7ed41",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "21418df7-d61a-4c08-8b11-65459c30c028",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ece17190-7516-4922-b73c-d0c10af69895",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "edd6f6b4-a768-4489-80f3-e868c03b9a85",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "2a470ce2-9361-4473-bd77-096eb3e17ac1",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "adc4162d-510c-4c49-9266-f7a753997f40",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "74f6c319-72ad-4f29-9e18-9c88e0c12cf7",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6d0c20f3-eafa-493f-84ba-93704471832f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0e8e416b-d73b-4aa8-af7f-df7465f120c0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "383cc71a-7c46-4f9d-b8fc-e53f4ea074f6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "dd11673a-54f5-4709-8aa8-0b45ac507bbb",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d105b1db-f469-43d2-aa06-0a27e8782236",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "7cd7fae2-f7be-429f-bce4-8a266d5f4d62",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5452bf7a-c7b6-4156-81f9-e0027c46f8d0",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3f7ead6a-0ade-4dfa-b8e8-52b88c4ad3f3",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "fcf5f8cd-81db-4ed3-9809-e7e3acd9bd9e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "690e47cf-81ca-4866-8691-ffe0f2a2bfcf",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9d62b4c9-735b-4db2-8699-b0d0a1085831",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b6dfd676-683c-4be5-8452-439f158c5db4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5375ba5f-5efc-4b3c-8928-17821ca408f3",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ae4a0ed5-e887-4101-8fab-b8423dd1bb78",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7ad28754-fb25-4468-b227-4e488716bd66",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3d8fec8e-b40a-4deb-8c2b-5da65742c7be",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f81a3b88-b0be-4422-be63-31bcd7c355d9",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "86cc9df1-be76-40f7-b1dd-bcbd41fbcbd8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4f8e1060-130a-462d-b102-594667102cdd",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "14c53e61-0b6a-4ed1-ac77-1031338ac46e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a317d1de-2d7a-4dc4-b709-a557eddd2df3",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "01b049d3-a951-4bad-935f-ef3252766cad",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c8f08dcb-b7db-4ae8-92cb-4c8a7c27c304",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f8d9ab6b-f86a-4edf-94ce-c316d4715e3c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "24fcfa65-5a0a-4ca2-8095-9130127777d2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "cc075f67-4d3c-4a36-9199-2ece5eb57bc3",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "59dec190-7ca2-4c62-b45b-94edfa368e7b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "82239a80-3c40-490e-98f8-7f922fda6231",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "ae375d7a-4b20-44bd-ab4f-61c05b8dd8c6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f6b9abd5-17ff-42d7-a853-8f7da4147eca",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e84719f2-5e71-4b13-8822-313733e7e02b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6bf3ba20-62a8-41ac-8528-d06ec3e488a4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "67b44759-eadd-4c55-8ebf-c4589e428a56",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "909998c1-50b3-400c-ae23-deaa695588b0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "01455bb8-f590-45ad-ae21-c4bf41d55497",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "aa22002b-6c5d-474b-9447-92301278a7c2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5a7195a5-b457-471e-b4ee-a57ee483b9ae",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f7df0588-c4f6-43a1-9b37-67ccbb371918",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "14d60165-3648-4859-b01b-d6f8c3942b4f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f65917a9-3450-4d12-a864-09307eef0594",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "21c14451-e3a2-49f8-853c-e16793f47142",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "7baadebd-551f-4942-a1f9-5b8674064938",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "7f22ca43-5636-479e-8b78-1b374c42006c",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "2e1b8ca4-f891-4c69-86f5-02d995821b36",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "3b38b014-fca2-48cd-a833-4c958e70aad8",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "5384eee5-b236-40e1-8465-a72d03abcce6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e2ca2102-daea-4aaa-82e0-201b67ed2bce",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f1aca4ee-91a1-4f81-a6e4-693083c09074",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "2288766f-ba49-42ea-b7c9-f1117d6b0098",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ffae2491-d326-46cb-8be7-453e6537c7be",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e46886e8-bf0a-4500-bcca-ce4970e230af",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "19124d9e-3617-4d35-af71-48ffe9047b9d",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "6d125962-5d45-42e0-bc95-9cebafcd0bbc",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "7cee68b6-8c7d-481c-baad-7f0e108d02be",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "11dacd41-b51f-4404-8205-c6b886f314bf",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "938d596b-8789-44ec-b997-7b719d1dc7af",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "535adfc3-6dc0-43d1-b0d5-86b7cb05b385",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "b30774cb-fd35-4d69-8fe7-f2bac22fca60",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e1b97d6a-3c17-4b38-8747-f0ee72384d70",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "c75c7a1a-ab46-49d9-ae35-1f13607f59c7",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "4eead308-a6b3-413d-83cb-f3fea5af7759",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0cd7d603-d7a0-4f5f-9505-3945e1e7bf2c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d4c7e7ad-bed7-4b09-990c-e19342173f6f",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8adde159-7af6-4749-b053-8360503defa5",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "c1106dc3-6620-42bf-857b-c96de66f185a",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4e269678-749f-4f34-90e6-8affec298968",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8afb8d27-5a4e-47a0-a4fa-d89c4754fe15",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a72fd6e4-7211-40fb-939b-aaa0c7310de9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5de7c738-45bf-410e-a9c1-961bf8e40d73",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8a758026-bc75-4d61-ae0c-62deb757d5f6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f814519e-e39f-4dec-9655-e88934330518",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "09b66c90-6b17-4132-b92a-e9d7aea56b92",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9915593e-f8ef-4040-b67e-85f65cb4aabc",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4635e73d-fd39-4653-ae49-fe4858893cb7",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d706587a-3ab7-498f-88a3-34c97583c080",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "604e7733-dc2b-472a-91c0-4615baa732b9",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9c230ad4-3f60-4756-9cfd-571b55bc00aa",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "30d8a7ae-cade-404b-ace7-847cf1c2b906",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e8118125-027a-491f-8abd-198c2d047897",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f3762dab-9f3e-4c83-bf9f-c77f457b94b4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "62fc3abe-c05e-49e6-a5ef-77bc84b482e0",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e9315ae6-88f8-44b7-8af8-45539d74b1e6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "fa9bb4e2-9bf7-4370-ace0-80079689b533",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e81e1105-8ad1-428b-ae1e-91202f0b37fc",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "100e0b99-7ea5-45d8-8982-3a1e9e1701e2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "f3fa6be3-4162-486b-a49f-d4ef164cec6c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "227b9f7b-6437-4b04-900d-ba03cd7582d6",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a280a8d8-69e3-4b3f-a20f-1e91ae0d6413",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e6a27483-7b5c-4eca-9ddf-8c719a31c086",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "92353857-e208-4b2d-8a1b-746b6f95edc3",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "97300bef-c98f-4e01-8836-a0dbb0ae3104",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "eda00733-42fc-44cf-b8a9-0bde62240847",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "240069d3-7bcf-47d8-a047-01cda1c69519",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "6d571477-d010-480b-b138-bb6e3bb8e7fa",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "30d3047f-448e-4fa8-92d4-01b0ec314872",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "eaf293e5-227f-4e8f-9d28-89d37f3bb7d6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f46ebc09-4569-4555-a6a8-ae285d7787f5",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "0104606a-756c-488b-ae74-76028e5357b5",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "0284ccdb-f6b3-4f0b-9511-903332c163a7",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "d4e14a7f-2488-464c-a651-27d6d7ecc17c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "070e5cf4-744f-4271-9497-1f72b82ac1ce",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "de8d2cc7-d7c2-4b97-ac58-417cb8515b2e",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "8605592c-77bd-4bf6-afc2-4101adf92a67",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e0fad5a9-eaee-4d16-b866-d977483f1bf0",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "00ed6a16-af4d-42d1-ab89-430df4d824ae",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "78baa035-8b93-44b2-9cc3-244348ce498f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "d1e821bf-ef2c-4053-9479-c1c8fe602fd2",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1e7fb27c-1eae-4e6a-8c5b-3db259a434c6",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "bee739f4-82c3-4318-b1b4-6efd8eb4e43b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "1dea19e6-6764-45b9-9572-6f73a37d87cd",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "67c60147-ac18-4ca5-8e04-cc0dbaeedf93",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "8dd83edb-2a4b-4ddf-ac7f-5853a4a15ba4",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "305437ca-f8e6-4987-93ba-37c9bbf4dc1e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "4e2da115-6c1b-423d-8771-fecb2a920f5f",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "a468eeb4-d2cb-4d84-9c59-633d008f55ee",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "ad879b22-de14-49a0-9568-96d56442d390",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "88e0254d-f0bb-4a6d-a95c-e493318ce656",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "3e95370b-f91a-4157-91ff-60b3b82b00b8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "afe1dcf9-e0a1-4160-ae11-542f0808b81b",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "52f7fdd9-4c94-473f-b45a-cb87093dfe76",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "9fbc9637-b352-459e-8b2d-1b3cfc08fea7",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "e972f0ba-a787-41e2-9492-6e770f13c9a2",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "255341e2-2ea9-4b4d-8a49-ddf291815ccc",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "975d70fe-e4a9-4d18-970e-98bdcd05c6d5",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "21760e60-5fbb-405d-8fa5-998d5e70333e",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "352916e7-1719-480a-ac95-9b91cafc384c",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "f6eba526-c8c5-41d4-9a13-abcec9861c75",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "54e6dc1d-88c6-44b6-88b4-75cbc50d58f8",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "5929bec3-1c4d-4000-8597-3efcfed75123",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    },
+    {
+      "user_id": "a0f2d1b2-6d2c-45ca-84c5-53f88f129775",
+      "deposit_accounts": [],
+      "savings_accounts": [],
+      "debit_card_accounts": [
+        {
+          "account_id": "e88e28c2-7fb8-4c55-966c-0bd1a1f8d4f4",
+          "virtual_cards": [],
+          "physical_cards": [],
+          "top_up_operations": [],
+          "transfer_operations": [],
+          "purchase_operations": [],
+          "cash_withdrawal_operations": []
+        }
+      ],
+      "credit_card_accounts": []
+    }
+  ]
+}
