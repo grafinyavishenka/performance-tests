@@ -18,6 +18,7 @@ from clients.http.gateway.client import (
     build_gateway_http_client,
     build_gateway_locust_http_client
 )
+from tools.routes import APIRoutes
 
 
 class AccountsGatewayHTTPClient(HTTPClient):
@@ -25,17 +26,18 @@ class AccountsGatewayHTTPClient(HTTPClient):
     Клиент для взаимодействия с /api/v1/accounts сервиса http-gateway.
     """
 
-    def get_accounts_api(self, query: GetAccountsQuerySchema) -> Response:
+    def get_accounts_api(self, query: GetAccountsQuerySchema):
         """
         Выполняет GET-запрос на получение списка счетов пользователя.
 
         :param query: Pydantic-модель с параметрами запроса, например: {'userId': '123'}.
         :return: Объект httpx.Response с данными о счетах.
         """
+
         return self.get(
-            "/api/v1/accounts",
+            APIRoutes.ACCOUNTS,
             params=QueryParams(**query.model_dump(by_alias=True)),
-            extensions=HTTPClientExtensions(route="/api/v1/accounts")
+            extensions=HTTPClientExtensions(route=APIRoutes.ACCOUNTS)
         )
 
     def open_deposit_account_api(self, request: OpenDepositAccountRequestSchema) -> Response:
@@ -45,8 +47,9 @@ class AccountsGatewayHTTPClient(HTTPClient):
         :param request: Pydantic-модель с userId.
         :return: Объект httpx.Response с результатом операции.
         """
+
         return self.post(
-            "/api/v1/accounts/open-deposit-account",
+            f"{APIRoutes.ACCOUNTS}/open-deposit-account",
             json=request.model_dump(by_alias=True)
         )
 
@@ -57,8 +60,9 @@ class AccountsGatewayHTTPClient(HTTPClient):
         :param request: Pydantic-модель с userId.
         :return: Объект httpx.Response.
         """
+
         return self.post(
-            "/api/v1/accounts/open-savings-account",
+            f"{APIRoutes.ACCOUNTS}/open-savings-account",
             json=request.model_dump(by_alias=True)
         )
 
@@ -69,8 +73,9 @@ class AccountsGatewayHTTPClient(HTTPClient):
         :param request: Pydantic-модель с userId.
         :return: Объект httpx.Response.
         """
+
         return self.post(
-            "/api/v1/accounts/open-debit-card-account",
+            f"{APIRoutes.ACCOUNTS}/open-debit-card-account",
             json=request.model_dump(by_alias=True)
         )
 
@@ -81,8 +86,9 @@ class AccountsGatewayHTTPClient(HTTPClient):
         :param request: Pydantic-модель с userId.
         :return: Объект httpx.Response.
         """
+
         return self.post(
-            "/api/v1/accounts/open-credit-card-account",
+            f"{APIRoutes.ACCOUNTS}/open-credit-card-account",
             json=request.model_dump(by_alias=True)
         )
 
